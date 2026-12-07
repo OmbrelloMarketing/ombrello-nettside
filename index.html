@@ -28,6 +28,7 @@
   <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="stylesheet" href="fonts.css">
+  <link rel="preload" href="img/salong-interior-1024.webp" as="image" type="image/webp" imagesrcset="img/salong-interior-640.webp 640w, img/salong-interior-1024.webp 1024w" imagesizes="(min-width: 900px) 30rem, 100vw">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
   {
@@ -52,6 +53,78 @@
     "currenciesAccepted": "NOK"
   }
   </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Hva koster annonsene i tillegg?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Annonsebudsjettet betaler du selv, direkte til Google eller Meta. Et fornuftig testbudsjett er ofte 3 000 til 5 000 kroner på 30 dager. Det kommer i tillegg til prisen for oppsettet."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Må jeg gi dere passordet mitt?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nei. Du eier kontoene selv. På Google-profilen og i Meta legger du oss til som administrator. Vi skal ikke ha passordet ditt."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kan vi ta praten på Zoom?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. Vi kan møtes i lokalet ditt eller ta en kort prat på Zoom, det som passer deg best. Telefon går også fint."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hva trenger dere fra meg?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Litt tid til en første prat, tilgang som administrator der det trengs, og gjerne noen bilder fra hverdagen. Har du ikke bilder, kan vi ta dem sammen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hvor lang tid tar det?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En Google-bedriftsprofil tar vanligvis noen dager når vi har bilder og riktige opplysninger. En annonsekampanje følger vi opp i 30 dager. Sosiale medier kjører vi måned for måned."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Er jeg bundet til en lang avtale?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nei. Pakke 1 er et engangsoppdrag. Sosiale medier og annonser avtales måned for måned, uten lang binding."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hvorfor er prisene lavere enn hos et byrå?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Vi er nye og vil bygge erfaring og de første referansene sammen med lokale bedrifter. Derfor holder vi prisene lave nå, uten at jobben blir gjort dårligere."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Lover dere at jeg kommer øverst på Google?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nei. Det kan ingen love ærlig. Det vi gjør, er å rydde profilen, gjøre den komplett og hjelpe deg med å be om ekte anmeldelser, så det blir lettere for folk i Bergen å finne deg."
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <a class="skip" href="#innhold">Hopp til innhold</a>
@@ -65,19 +138,21 @@
         <span class="brand-name">Ombrello Marketing</span>
       </a>
       <nav class="nav-desktop" aria-label="Hovedmeny">
+        <a href="#tjenester">Tjenester og priser</a>
+        <a href="#slik-vi-jobber">Slik jobber vi</a>
+        <a href="#eksempler">Case</a>
         <a href="#om-oss">Om oss</a>
-        <a href="#tjenester">Tjenester</a>
-        <a href="#kunder">Case</a>
-        <a href="#kontakt">Kontakt</a>
+        <a class="nav-phone" href="tel:+4791783235"><span class="visually-hidden">Ring oss på </span>917 83 235</a>
         <a class="btn" href="#kontakt">Book en gratis prat</a>
       </nav>
       <details class="nav-mobile">
         <summary>Meny</summary>
         <div class="nav-panel">
+          <a href="#tjenester">Tjenester og priser</a>
+          <a href="#slik-vi-jobber">Slik jobber vi</a>
+          <a href="#eksempler">Case</a>
           <a href="#om-oss">Om oss</a>
-          <a href="#tjenester">Tjenester</a>
-          <a href="#kunder">Case</a>
-          <a href="#kontakt">Kontakt</a>
+          <a href="#faq">Spørsmål</a>
           <a class="btn" href="#kontakt">Book en gratis prat</a>
         </div>
       </details>
@@ -88,50 +163,103 @@
     <section class="hero" id="forside">
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow">Digital markedsføring i Bergen</p>
+          <p class="eyebrow">Digital markedsføring for små bedrifter i Bergen</p>
           <h1>Vi dekker det digitale, så du kan fokusere på kundene</h1>
-          <p class="hero-lead">Ombrello Marketing hjelper små bedrifter i Bergen å bli funnet på Google og Instagram – frisører, kafeer, håndverkere og butikker. Lav startpris, og du eier alltid dine egne kontoer.</p>
+          <p class="hero-lead">Google-profil, Instagram og enkle annonser for frisører, kafeer, håndverkere og butikker i Bergen. Faste priser fra 1&nbsp;990&nbsp;kr, og du eier alltid dine egne kontoer.</p>
           <div class="hero-actions">
-            <a class="btn" href="#kontakt">Book en gratis prat</a>
-            <a class="btn btn-ghost" href="#tjenester">Se tjenester og priser</a>
+            <a class="btn btn-lg" href="#kontakt">Book en gratis prat</a>
+            <a class="btn btn-ghost btn-lg" href="#tjenester">Se priser</a>
           </div>
+          <ul class="reassure" aria-label="Om den gratis praten">
+            <li>Gratis og uforpliktende</li>
+            <li>10 til 15 minutter</li>
+            <li>I salongen eller på Zoom</li>
+          </ul>
         </div>
-        <div class="hero-mark" aria-hidden="true">
-          <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
-            <path fill="currentColor" d="M24 6C13.8 6 6.5 15.2 6.5 22.6c0 1.1.9 1.5 1.6.7 2.6-2.7 5.6-3.9 8.3-3.9 2.5 0 4.7 1.2 7.6 1.2s5.1-1.2 7.6-1.2c2.7 0 5.7 1.2 8.3 3.9.7.8 1.6.4 1.6-.7C41.5 15.2 34.2 6 24 6z"/>
-            <path d="M24 20.8v18.2M24 39c0 3.1-2.3 4.7-4.7 4.7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
-          </svg>
-        </div>
+        <figure class="hero-media">
+          <img src="img/salong-interior-1024.webp"
+               srcset="img/salong-interior-640.webp 640w, img/salong-interior-1024.webp 1024w"
+               sizes="(min-width: 900px) 30rem, 100vw"
+               width="1024" height="768" fetchpriority="high"
+               alt="Lun frisørsalong en regnværsdag i Bergen, med en ledig frisørstol foran et rundt speil og gamle trehus utenfor vinduet">
+          <figcaption class="hero-badge">
+            <strong>Fra 1&nbsp;990&nbsp;kr</strong>
+            <span>Ingen lang binding</span>
+          </figcaption>
+        </figure>
       </div>
     </section>
 
-    <section id="om-oss">
+    <section class="promises" aria-label="Det du kan regne med">
       <div class="wrap">
-        <p class="section-kicker">Om oss</p>
-        <h2 class="section-title">Om Ombrello</h2>
-        <div class="about-copy">
-          <p class="about-lead">Ombrello Marketing hjelper små, lokale bedrifter i Bergen å bli lettere å finne på Google og Instagram.</p>
-          <p>Vi er et lite, nytt tilbud her i byen – laget for frisører, kafeer, håndverkere og butikker som vil bli funnet, uten store byråord. Prisene er bevisst lave fordi vi er i startfasen og vil bygge erfaring sammen med dere. Jobben skal likevel gjøres skikkelig, og du eier alltid dine egne kontoer.</p>
-        </div>
-        <div class="name-note">
-          <h3>Hvorfor navnet Ombrello?</h3>
-          <p>Ombrello er italiensk for paraply. Navnet peker på det vi gjør: vi dekker alt det digitale, så du kan fokusere på kundene. I en by med mer enn nok vær skal du kunne legge merkevaren din under et tak – Google-profilen, Instagram og enkle annonser – og selv bruke tiden på kundene i lokalet.</p>
-          <p>Vi lover ikke at du kommer øverst på Google. Det kan ingen gjøre ærlig. Det vi kan, er å rydde, sette opp og følge opp – så folk i nabolaget lettere finner deg.</p>
-        </div>
+        <ul class="promise-list">
+          <li><span class="promise-icon" aria-hidden="true">kr</span><span><strong>Prisene står her</strong> Du trenger ikke ringe for å få vite hva det koster.</span></li>
+          <li><span class="promise-icon" aria-hidden="true">✓</span><span><strong>Ingen lang binding</strong> Måned for måned, eller ett engangsoppdrag.</span></li>
+          <li><span class="promise-icon" aria-hidden="true">⌂</span><span><strong>Du eier kontoene</strong> Vi skal aldri ha passordet ditt.</span></li>
+          <li><span class="promise-icon" aria-hidden="true">☂</span><span><strong>Lokalt i Bergen</strong> Én fast kontaktperson hele veien.</span></li>
+        </ul>
       </div>
     </section>
 
-    <section id="tjenester">
+    <section id="kjenner-du-deg-igjen" class="band-sand">
+      <div class="wrap split">
+        <div>
+          <p class="section-kicker">Kjenner du deg igjen?</p>
+          <h2 class="section-title">Du gjør jobben i lokalet. Vi tar det digitale.</h2>
+          <ul class="pain-list">
+            <li>Instagram blir stille når det er travelt, og det er jo da du har mest å vise fram.</li>
+            <li>Google-profilen har gamle åpningstider, få bilder eller ingen svar på anmeldelser.</li>
+            <li>Du vet at du burde annonsere, men ikke hvor du skal begynne eller hva det koster.</li>
+            <li>Etter en lang dag har du ikke lyst til å skrive tekst til innlegg.</li>
+          </ul>
+          <p class="split-note">Det er helt vanlig. Vi tar over det som tar tid, du ser planen før noe publiseres, og du får vite hva som skjer på vanlig norsk.</p>
+          <a class="text-link" href="#tjenester">Se hva vi kan hjelpe med →</a>
+        </div>
+        <figure class="split-media">
+          <img src="img/frisor-hender-1024.webp"
+               srcset="img/frisor-hender-640.webp 640w, img/frisor-hender-1024.webp 1024w"
+               sizes="(min-width: 900px) 28rem, 100vw"
+               width="1024" height="768" loading="lazy" decoding="async"
+               alt="Hender som føner og former bølgete brunt hår med en rund børste i en varm frisørsalong">
+        </figure>
+      </div>
+    </section>
+
+    <section id="hvor-kundene-er">
+      <div class="wrap">
+        <p class="section-kicker">Der kundene leter</p>
+        <h2 class="section-title">Tre steder nye kunder finner deg</h2>
+        <p class="section-intro">De fleste sjekker mobilen før de bestiller time eller stikker innom. Det er der vi hjelper deg med å se ordentlig ut.</p>
+        <ol class="where-list">
+          <li>
+            <h3>Google og Google Maps</h3>
+            <p>Folk søker «frisør i nærheten» eller «kafé Møhlenpris». En komplett profil med bilder, åpningstider og ekte anmeldelser gjør det lettere å velge deg.</p>
+          </li>
+          <li>
+            <h3>Instagram og Facebook</h3>
+            <p>Feeden din er utstillingsvinduet. Jevne innlegg viser arbeidet ditt og minner faste kunder på at det er på tide igjen.</p>
+          </li>
+          <li>
+            <h3>Anbefalinger</h3>
+            <p>Når noen anbefaler deg, er det første de gjør å søke deg opp. Da bør det de finner, stemme med det gode inntrykket.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="tjenester" class="band-raised">
       <div class="wrap">
         <p class="section-kicker">Tjenester og priser</p>
-        <h2 class="section-title">Tre enkle pakker</h2>
-        <p class="section-intro">Du velger det som er mest nyttig akkurat nå. Vi starter gjerne i det små, leverer skikkelig, og tar det derfra.</p>
+        <h2 class="section-title">Tre enkle pakker, faste priser</h2>
+        <p class="section-intro">Du velger det som er mest nyttig akkurat nå. Vi starter gjerne i det små, leverer skikkelig og tar det derfra.</p>
         <div class="cards">
-          <article class="card">
-            <p class="card-label">Pakke 1 · Engang</p>
+          <article class="card card-start">
+            <p class="card-flag">Godt sted å starte</p>
+            <p class="card-label">Pakke 1 · Engangsoppdrag</p>
             <h3>Google-bedriftsprofil</h3>
             <p class="price">1&nbsp;990&nbsp;kr</p>
             <p class="price-note">én gang</p>
+            <p class="card-fit">Passer når profilen mangler, er utdatert eller har få bilder.</p>
             <ul>
               <li>Hjelp til å opprette eller rydde profilen</li>
               <li>5 til 10 enkle bilder</li>
@@ -139,25 +267,29 @@
               <li>Enkel veiledning for anmeldelser</li>
               <li>Du legger oss til som administrator</li>
             </ul>
+            <a class="btn btn-card" href="mailto:post@ombrello.no?subject=Sp%C3%B8rsm%C3%A5l%20om%20Google-bedriftsprofil">Spør om denne pakken</a>
           </article>
           <article class="card">
             <p class="card-label">Pakke 2 · Månedlig</p>
             <h3>Sosiale medier</h3>
             <p class="price">3&nbsp;990&nbsp;kr</p>
             <p class="price-note">i måneden · første måned 1&nbsp;990&nbsp;kr</p>
+            <p class="card-fit">Passer når du vil være synlig jevnt uten å bruke kveldene på det.</p>
             <ul>
               <li>8 innlegg på Instagram og Facebook</li>
               <li>Tekst til hvert innlegg</li>
               <li>Enkel plan avtalt på forhånd</li>
               <li>Publisering og kort rapport</li>
-              <li>Dere sender bilder, eller tar dem sammen</li>
+              <li>Dere sender bilder, eller vi tar dem sammen</li>
             </ul>
+            <a class="btn btn-card" href="mailto:post@ombrello.no?subject=Sp%C3%B8rsm%C3%A5l%20om%20sosiale%20medier">Spør om denne pakken</a>
           </article>
           <article class="card">
             <p class="card-label">Pakke 3 · Kampanje</p>
             <h3>Annonsekampanje</h3>
             <p class="price">3&nbsp;490&nbsp;kr</p>
             <p class="price-note">for oppsett og første måned</p>
+            <p class="card-fit">Passer når du vil fylle ledige timer eller lansere noe nytt.</p>
             <ul>
               <li>Ett tydelig mål og én enkel kampanje</li>
               <li>2 til 3 annonsevarianter</li>
@@ -165,44 +297,147 @@
               <li>Oppfølging i 30 dager og kort rapport</li>
               <li>Annonsebudsjettet betaler du selv, direkte til Google eller Meta</li>
             </ul>
+            <a class="btn btn-card" href="mailto:post@ombrello.no?subject=Sp%C3%B8rsm%C3%A5l%20om%20annonsekampanje">Spør om denne pakken</a>
           </article>
         </div>
-        <p class="vat-note">Prisene er totale priser. Ombrello er ikke mva-registrert, og det legges derfor ikke til merverdiavgift.</p>
+        <p class="vat-note">Prisene er totale priser. Ombrello er ikke mva-registrert, og det legges derfor ikke til merverdiavgift. Annonsebudsjettet i pakke 3 kommer i tillegg og betales direkte til Google eller Meta.</p>
         <p class="honest">Vi lover ikke toppplassering på Google. Det kan ingen love ærlig. Etter første måned med annonser kan vi avtale 2&nbsp;490&nbsp;kr i måneden hvis du vil fortsette.</p>
+        <p class="help-choose">Usikker på hva du trenger? <a href="#kontakt">Ta en gratis prat</a>, så foreslår vi hvor det lønner seg å starte.</p>
       </div>
     </section>
 
-    <section id="slik-vi-jobber">
+    <section id="eksempelmaned">
+      <div class="wrap split split-reverse">
+        <div>
+          <p class="section-kicker">Pakke 2 i praksis</p>
+          <h2 class="section-title">Slik kan en måned med innlegg se ut</h2>
+          <p class="section-intro">Et eksempel for en frisørsalong. Planen lager vi sammen, ut fra det du vil ha flere av.</p>
+          <ol class="month">
+            <li><span class="month-week">Uke 1</span> Velkommen inn: bilde av lokalet og hvem som jobber der · Sesongtips til håret i vinterværet</li>
+            <li><span class="month-week">Uke 2</span> Før og etter, med kundens samtykke · Slik bestiller du time</li>
+            <li><span class="month-week">Uke 3</span> Et produkt dere bruker og hvorfor · En vanlig dag bak stolen</li>
+            <li><span class="month-week">Uke 4</span> Ledige timer neste uke · Takk for måneden og en påminnelse om å gi en anmeldelse</li>
+          </ol>
+          <p class="example-note">Eksempel, ikke en fast mal. Alt tilpasses bedriften din.</p>
+        </div>
+        <figure class="split-media">
+          <img src="img/mobil-sosiale-medier-1024.webp"
+               srcset="img/mobil-sosiale-medier-640.webp 640w, img/mobil-sosiale-medier-1024.webp 1024w"
+               sizes="(min-width: 900px) 28rem, 100vw"
+               width="1024" height="768" loading="lazy" decoding="async"
+               alt="En hånd holder en mobil med et rutenett av frisyrebilder fra sosiale medier, med en lun salong i bakgrunnen">
+        </figure>
+      </div>
+    </section>
+
+    <section id="slik-vi-jobber" class="band-sand">
       <div class="wrap">
         <p class="section-kicker">Slik jobber vi</p>
-        <h2 class="section-title">Kort prat, så kommer vi i gang</h2>
-        <p class="section-intro">Målet første gang er ikke å selge en stor avtale. Det er å møtes, bli enige om det som er mest nyttig, og starte der.</p>
-        <ol class="timeline">
+        <h2 class="section-title">Fra første prat til ferdig oppsett</h2>
+        <p class="section-intro">Målet første gang er ikke å selge en stor avtale. Det er å bli enige om det som er mest nyttig, og starte der.</p>
+        <ol class="steps">
           <li>
             <p class="step-label">Steg 1</p>
-            <h3>Kort prat i lokalet</h3>
-            <p>Vi tar en prat på 10 til 15 minutter, enten i salongen eller på Zoom, det som passer deg best. Vi ser på Google-profilen og de sosiale mediene dine, og blir enige om neste steg.</p>
+            <h3>Kort prat i salongen eller på Zoom</h3>
+            <p>Vi tar en prat på 10 til 15 minutter, enten i salongen eller på Zoom, det som passer deg best. Vi ser på Google-profilen og de sosiale mediene dine.</p>
           </li>
           <li>
             <p class="step-label">Steg 2</p>
-            <h3>Vi rydder og setter opp</h3>
-            <p>Vi fikser det vi har avtalt: profilen, innlegg eller en enkel kampanje. Du får vite hva som skjer underveis, på vanlig norsk.</p>
+            <h3>Du får et enkelt forslag</h3>
+            <p>Du får vite hva vi anbefaler, hva det koster og når det blir gjort. Ingenting starter før du har sagt ja.</p>
           </li>
           <li>
             <p class="step-label">Steg 3</p>
-            <h3>Dere eier alt</h3>
-            <p>Kontoene står i ditt navn. Du legger oss til som administrator der det trengs, og kan fjerne tilgangen når som helst. Vi skal ikke ha passordet ditt.</p>
+            <h3>Vi rydder og setter opp</h3>
+            <p>Vi fikser det vi har avtalt: profilen, innlegg eller en enkel kampanje. Du ser planen før noe publiseres.</p>
+          </li>
+          <li>
+            <p class="step-label">Steg 4</p>
+            <h3>Du eier alt</h3>
+            <p>Kontoene står i ditt navn. Du legger oss til som administrator der det trengs, og kan fjerne tilgangen når som helst.</p>
           </li>
         </ol>
+        <a class="btn" href="#kontakt">Start med en gratis prat</a>
       </div>
     </section>
 
-    <section id="kunder">
+    <section id="eksempler">
       <div class="wrap">
-        <p class="section-kicker">Kunder og anbefalinger</p>
-        <h2 class="section-title">De første casene kommer her</h2>
+        <p class="section-kicker">Case</p>
+        <h2 class="section-title">Case-eksempler: slik ville vi tatt tak i det</h2>
+        <p class="section-intro">Vi er nye, så i stedet for kundehistorier viser vi tre <strong>oppdiktede eksempler</strong> på typiske bedrifter i Bergen. De viser hvordan vi jobber, ikke resultater vi har oppnådd.</p>
+        <div class="case-grid">
+          <article class="case">
+            <img src="img/salong-interior-640.webp" width="640" height="480" loading="lazy" decoding="async" alt="Ledig frisørstol og speil i en lun salong">
+            <div class="case-body">
+              <p class="case-tag">Eksempel · Frisørsalong</p>
+              <h3>Liten salong med to stoler</h3>
+              <p><strong>Utgangspunkt:</strong> Google-profilen har gamle bilder, og Instagram ble sist oppdatert i sommer.</p>
+              <p><strong>Det vi ville gjort:</strong> Ryddet profilen med nye bilder og riktige åpningstider (pakke 1), og så en måned med jevne innlegg (pakke 2).</p>
+            </div>
+          </article>
+          <article class="case">
+            <img src="img/kafe-interior-640.webp" width="640" height="480" loading="lazy" decoding="async" alt="Lun kafédisk med smørbrød, kanelsnurrer og kaffemaskin en regnværsdag">
+            <div class="case-body">
+              <p class="case-tag">Eksempel · Kafé</p>
+              <h3>Nabolagskafé som vil ha flere til lunsj</h3>
+              <p><strong>Utgangspunkt:</strong> Mange kjenner kafeen, men få vet at den har lunsjmeny.</p>
+              <p><strong>Det vi ville gjort:</strong> En enkel annonse rettet mot folk i nærområdet i lunsjtiden, med oppfølging i 30 dager (pakke 3).</p>
+            </div>
+          </article>
+          <article class="case">
+            <img src="img/bergen-gate-640.webp" width="640" height="360" loading="lazy" decoding="async" alt="Brosteinsgate i Bergen med små butikker i gamle trehus i skumringen">
+            <div class="case-body">
+              <p class="case-tag">Eksempel · Butikk</p>
+              <h3>Butikk i sentrum uten Google-profil</h3>
+              <p><strong>Utgangspunkt:</strong> Butikken dukker ikke opp når folk søker i kartet.</p>
+              <p><strong>Det vi ville gjort:</strong> Opprettet og fylt ut profilen, lagt inn bilder og laget en enkel rutine for å be om ekte anmeldelser.</p>
+            </div>
+          </article>
+        </div>
         <div class="clients-box">
-          <p>Vi er i startfasen, så de første kundene og anbefalingene legger vi ut her når vi har jobbet sammen – ikke før. Ingen oppdiktede tilbakemeldinger, og ingen tall vi ikke kan stå inne for. Vil du være en av de første? Ta en prat, så tar vi det derfra.</p>
+          <p><strong>De første ekte casene kommer her.</strong> Når vi har jobbet sammen med de første kundene, legger vi ut det vi har gjort, med deres tillatelse. Ingen oppdiktede tilbakemeldinger, og ingen tall vi ikke kan stå inne for. Vil du være en av de første? <a href="#kontakt">Ta en prat</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="om-oss" class="band-raised">
+      <div class="wrap split">
+        <div>
+          <p class="section-kicker">Om oss</p>
+          <h2 class="section-title">Om Ombrello</h2>
+          <p class="about-lead">Ombrello Marketing hjelper små, lokale bedrifter i Bergen med å bli lettere å finne på Google og Instagram.</p>
+          <p>Vi er et lite, nytt tilbud her i byen, laget for frisører, kafeer, håndverkere og butikker som vil bli funnet, uten store byråord. Bak Ombrello står Rebin Gravi, så du snakker med samme person fra første prat til ferdig jobb.</p>
+          <p>Prisene er bevisst lave fordi vi er i startfasen og vil bygge erfaring sammen med dere. Jobben skal likevel gjøres skikkelig, og du eier alltid dine egne kontoer.</p>
+        </div>
+        <figure class="split-media">
+          <img src="img/arbeidsbord-1024.webp"
+               srcset="img/arbeidsbord-640.webp 640w, img/arbeidsbord-1024.webp 1024w"
+               sizes="(min-width: 900px) 28rem, 100vw"
+               width="1024" height="768" loading="lazy" decoding="async"
+               alt="Lyst arbeidsbord sett ovenfra med bærbar PC, innholdsplan, notatbok med skisser, terrakotta kaffekopp og en plante">
+        </figure>
+      </div>
+      <div class="wrap">
+        <div class="name-note">
+          <h3>Hvorfor navnet Ombrello?</h3>
+          <p>Ombrello er italiensk for paraply. Navnet peker på det vi gjør: vi dekker alt det digitale, så du kan fokusere på kundene. I en by med mer enn nok vær skal du kunne samle det digitale under ett tak, altså Google-profilen, Instagram og enkle annonser, og selv bruke tiden på kundene i lokalet.</p>
+          <p>Vi lover ikke at du kommer øverst på Google. Det kan ingen gjøre ærlig. Det vi kan, er å rydde, sette opp og følge opp, så folk i nabolaget lettere finner deg.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="lokalt" class="local">
+      <img class="local-bg" src="img/bergen-gate-1024.webp"
+           srcset="img/bergen-gate-640.webp 640w, img/bergen-gate-1024.webp 1024w"
+           sizes="100vw" width="1024" height="576" loading="lazy" decoding="async"
+           alt="Våt brosteinsgate i Bergen i skumringen, med lys fra små butikker i fargerike trehus">
+      <div class="wrap local-inner">
+        <div class="local-card">
+          <p class="section-kicker">Lokalt</p>
+          <h2 class="section-title">Vi kommer gjerne innom</h2>
+          <p>Vi holder til i Bergen og møter deg der det passer: i salongen, i butikken eller på Zoom hvis det er enklere. Du trenger ikke forberede noe, vi ser på det du har sammen.</p>
+          <a class="btn" href="#kontakt">Avtal en prat</a>
         </div>
       </div>
     </section>
@@ -211,14 +446,23 @@
       <div class="wrap">
         <p class="section-kicker">Spørsmål</p>
         <h2 class="section-title">Ofte stilte spørsmål</h2>
+        <div class="faq-layout">
         <div class="faq">
           <details class="faq-item">
             <summary>Hva koster annonsene i tillegg?</summary>
             <p>Annonsebudsjettet betaler du selv, direkte til Google eller Meta. Et fornuftig testbudsjett er ofte 3&nbsp;000 til 5&nbsp;000 kroner på 30 dager. Det kommer i tillegg til prisen for oppsettet.</p>
           </details>
           <details class="faq-item">
-            <summary>Må jeg gi deg passordet mitt?</summary>
-            <p>Nei. Du eier kontoene selv. På Google-profilen legger du oss til som administrator. Vi skal ikke ha passordet ditt.</p>
+            <summary>Må jeg gi dere passordet mitt?</summary>
+            <p>Nei. Du eier kontoene selv. På Google-profilen og i Meta legger du oss til som administrator. Vi skal ikke ha passordet ditt.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Kan vi ta praten på Zoom?</summary>
+            <p>Ja. Vi kan møtes i lokalet ditt eller ta en kort prat på Zoom, det som passer deg best. Telefon går også fint.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Hva trenger dere fra meg?</summary>
+            <p>Litt tid til en første prat, tilgang som administrator der det trengs, og gjerne noen bilder fra hverdagen. Har du ikke bilder, kan vi ta dem sammen.</p>
           </details>
           <details class="faq-item">
             <summary>Hvor lang tid tar det?</summary>
@@ -229,18 +473,45 @@
             <p>Nei. Pakke 1 er et engangsoppdrag. Sosiale medier og annonser avtales måned for måned, uten lang binding.</p>
           </details>
           <details class="faq-item">
-            <summary>Lover dere at jeg kommer øverst på Google?</summary>
-            <p>Nei. Det kan ingen love ærlig. Det vi gjør, er å rydde profilen, gjøre den komplett og hjelpe deg med å be om ekte anmeldelser – så det blir lettere for folk i Bergen å finne deg.</p>
+            <summary>Hvorfor er prisene lavere enn hos et byrå?</summary>
+            <p>Vi er nye og vil bygge erfaring og de første referansene sammen med lokale bedrifter. Derfor holder vi prisene lave nå, uten at jobben blir gjort dårligere.</p>
           </details>
+          <details class="faq-item">
+            <summary>Lover dere at jeg kommer øverst på Google?</summary>
+            <p>Nei. Det kan ingen love ærlig. Det vi gjør, er å rydde profilen, gjøre den komplett og hjelpe deg med å be om ekte anmeldelser, så det blir lettere for folk i Bergen å finne deg.</p>
+          </details>
+        </div>
+        <aside class="faq-aside" aria-label="Flere spørsmål">
+          <h3>Fant du ikke svaret?</h3>
+          <p>Spør oss direkte. Det koster ingenting å spørre.</p>
+          <p class="faq-aside-links"><a href="tel:+4791783235">Ring 917 83 235</a><br><a href="mailto:post@ombrello.no?subject=Sp%C3%B8rsm%C3%A5l">post@ombrello.no</a></p>
+        </aside>
         </div>
       </div>
     </section>
 
-    <section id="kontakt">
+    <section id="kontakt" class="band-ink">
       <div class="wrap">
         <p class="section-kicker">Kontakt</p>
-        <h2 class="section-title">Ta kontakt</h2>
-        <p class="section-intro">Vi kan ta en uforpliktende prat i lokalet ditt, eller på telefon. Ingen binding – bare en kort samtale om hva som er mest nyttig for deg.</p>
+        <h2 class="section-title">Book en gratis prat</h2>
+        <p class="section-intro">Velg det som passer deg. Praten er gratis og uforpliktende, og tar 10 til 15 minutter.</p>
+        <ul class="meet-options">
+          <li>
+            <h3>I lokalet ditt</h3>
+            <p>Vi kommer innom salongen eller butikken din i Bergen.</p>
+            <a class="btn" href="mailto:post@ombrello.no?subject=Gratis%20prat%20i%20lokalet">Foreslå et tidspunkt</a>
+          </li>
+          <li>
+            <h3>På Zoom</h3>
+            <p>En kort videosamtale når det passer i hverdagen din.</p>
+            <a class="btn" href="mailto:post@ombrello.no?subject=Gratis%20prat%20p%C3%A5%20Zoom">Be om en Zoom-lenke</a>
+          </li>
+          <li>
+            <h3>På telefon</h3>
+            <p>Ring eller send SMS, så finner vi en tid.</p>
+            <a class="btn" href="tel:+4791783235">Ring 917 83 235</a>
+          </li>
+        </ul>
         <dl class="contact-list">
           <div>
             <dt>Telefon</dt>
@@ -259,7 +530,7 @@
             <dd>Rebin Gravi</dd>
           </div>
         </dl>
-        <a class="btn" href="mailto:post@ombrello.no?subject=Gratis%20prat">Send en e-post</a>
+        <p class="contact-privacy">Når du sender oss en e-post, bruker vi opplysningene bare til å svare deg. Les mer i <a href="personvern.html">personvernerklæringen</a>.</p>
       </div>
     </section>
   </main>
@@ -274,9 +545,10 @@
         <div>
           <p class="footer-label">Sider</p>
           <ul>
-            <li><a href="#forside">Forside</a></li>
+            <li><a href="#tjenester">Tjenester og priser</a></li>
+            <li><a href="#slik-vi-jobber">Slik jobber vi</a></li>
+            <li><a href="#eksempler">Case-eksempler</a></li>
             <li><a href="#om-oss">Om oss</a></li>
-            <li><a href="#tjenester">Tjenester</a></li>
             <li><a href="#kontakt">Kontakt</a></li>
             <li><a href="personvern.html">Personvernerklæring</a></li>
           </ul>
@@ -299,12 +571,19 @@
           </p>
         </div>
       </div>
+      <p class="image-note">Bildene på siden er illustrasjoner laget for Ombrello. De viser ikke kunder, ansatte eller arbeid vi har gjort for kunder.</p>
       <div class="legal-row">
         <p>© 2026 Ombrello Marketing</p>
         <p><a href="personvern.html">Personvernerklæring</a></p>
       </div>
     </div>
   </footer>
+
+  <nav class="mobile-cta" aria-label="Hurtigkontakt">
+    <a class="btn btn-ghost-light" href="tel:+4791783235">Ring</a>
+    <a class="btn" href="#kontakt">Book en gratis prat</a>
+  </nav>
+
   <script>
     document.querySelectorAll(".nav-panel a").forEach(function (link) {
       link.addEventListener("click", function () {
