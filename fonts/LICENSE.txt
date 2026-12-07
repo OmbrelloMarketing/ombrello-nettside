@@ -1,0 +1,2 @@
+Fraunces (Undercase Type) and Source Sans 3 (Adobe) are licensed under the SIL Open Font License, Version 1.1.
+They are self-hosted on this site and are not loaded from Google Fonts or any other third-party service.
